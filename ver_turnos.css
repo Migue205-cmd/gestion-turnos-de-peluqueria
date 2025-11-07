@@ -1,0 +1,43 @@
+/* --- Estilos para ver_turnos.php --- */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* Centra verticalmente */
+    align-items: center;      /* Centra horizontalmente */
+    height: 100vh;            /* Ocupa toda la altura de la pantalla */
+    background-color: #d66e19;
+}
+
+/* Centrar el título */
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Buscador centrado */
+#buscador {
+    width: 60%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #cf7e14;
+    font-size: 16px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Tabla centrada y más grande */
+table {
+    width: 90%;               /* 🔹 antes estaba en 80%, ahora ocupa más espacio */
+    max-width: 900px;         /* 🔹 límite máximo más amplio */
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    font-size: 17px;          /* 🔹 texto un poco más grande */
+}

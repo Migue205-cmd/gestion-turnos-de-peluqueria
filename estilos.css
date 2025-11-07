@@ -1,0 +1,199 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Fondo y centrado */
+body {
+    background-color: #470cd1;
+    height: 100vh; /* ocupa toda la pantalla */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* centra horizontal */
+    justify-content: center; /* centra vertical */
+    color: #af1c1c;
+}
+
+/* Título principal */
+h1 {
+    color: #222;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Formulario */
+form {
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Etiquetas e inputs */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+}
+
+/* Efecto al enfocar */
+input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Mensaje de resultado */
+#resultado {
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/* === ESTILOS PARA RESERVAR TURNOS === */
+
+/* --- Reset y fuente general --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* --- Cuerpo centrado --- */
+body {
+    background-color: #f0f2f5;
+    color: #333;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* --- Título --- */
+h1 {
+    color: #222;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* --- Formulario (mismo estilo que el de registro) --- */
+form {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    width: 400px; /* igual que el otro */
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* --- Campos de entrada --- */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* --- Botón --- */
+button {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* --- Mensaje de resultado --- */
+#resultado {
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+/* --- Estilos para ver_turnos.php --- */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+#buscador {
+    width: 60%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+table {
+    width: 80%;
+    max-width: 700px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
